@@ -1,0 +1,1 @@
+# EFCore.NetITISummer2025AugustD02
